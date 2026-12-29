@@ -1,0 +1,15 @@
+linear regression-> rss, finding best line- min rss; now, adding higher orders
+overfitting-> evaluating via train/test split, works well when we have eough observations
+*training error*(estimate such a model such that it reduces the training error)
+*test error*
+train/test curve (with complexity on x axis)
+adding more feature in linear regression-> increases the dimension of the graph
+
+house prices prediction, salary prediction(depends on??? these are the parameters we train/test), stock prediction prices(depends on news events, history, etc)
+tweet popularity, smart house(fitting the spatial model to predict temp and time etc) are also an example
+
+
+
+
+
+

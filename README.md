@@ -7,35 +7,43 @@ added.
 
 ## Repository contents
 
-### Module 1
+All six course modules are organized under [`part1/`](./part1/):
 
-- `peopleexample.ipynb` and `test.ipynb` — Jupyter notebooks
-- `people-example.csv` — example data used with the notebooks
+- [`module1/`](./part1/module1/) — introductory notebooks and example data
+- [`module2/`](./part1/module2/) — regression notebooks, data, notes, and
+  house-price assignment scripts
+- [`module3/`](./part1/module3/) — sentiment-analysis notebook, data, and
+  assignment script
+- [`module4/`](./part1/module4/) — Wikipedia retrieval notebook, data, and
+  assignment script
+- [`module5/`](./part1/module5/) — song recommendation notebook, data, and
+  assignment script
+- [`module6/`](./part1/module6/) — image retrieval notebooks, data, and
+  assignment script
 
-### Module 2
+[`part2/`](./part2/) is reserved for later course material.
 
-- `house_prices.py` — linear regression examples using scikit-learn and
-  statsmodels, a manual linear model, and a quadratic polynomial fit
-- `notes.txt` — notes on regression, residual error, model complexity, and
-  train/test evaluation
-- `regression-intro-annotated.pdf` — annotated regression lecture material
+## Running the assignment scripts
 
-## Running the house price examples
-
-Install the Python packages used by the script:
-
-```bash
-python -m pip install numpy matplotlib scikit-learn statsmodels
-```
-
-Then run it from the repository root:
+The scripts use pandas and scikit-learn where Turi Create is not available.
+Install the common dependencies with:
 
 ```bash
-python module2/house_prices.py
+python -m pip install numpy pandas matplotlib scikit-learn statsmodels
 ```
 
-The script prints regression results and opens plots. Its house-price values
-are example data and can be replaced with course or other data as needed.
+Run an assignment script from the repository root, for example:
+
+```bash
+python part1/module2/house_price_assignment.py
+python part1/module3/sentiment_assignment.py
+python part1/module4/wikipedia_retrieval_assignment.py
+python part1/module5/song_recommendation_assignment.py
+python part1/module6/image_retrieval_assignment.py
+```
+
+Where a course CSV is not present beside a script, it attempts to download the
+public course dataset. The original Jupyter notebooks may require Turi Create.
 
 ## Status
 

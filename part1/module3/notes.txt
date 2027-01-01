@@ -1,0 +1,25 @@
+classification: analyzing sentiment
+applications of this method->
+restaurant review system, multiclass classifier, spam filtering, image classification, personalized medical diagnosis like reading your brain
+
+Understanding Classification
+
+A classifier takes input data (x), processes it through a model, and predicts an output class (y), such as positive or negative sentiment.
+Classification can involve multiple categories beyond binary, such as categorizing webpages into education, finance, technology, etc.
+Applications of Classification: Spam filtering uses classifiers to distinguish spam emails from legitimate ones by analyzing text and sender information.
+In computer vision, classifiers identify objects in images, such as different dog breeds, using pixel data as input.
+
+linear classifier: use training data to decide the weight if each and then test on test data
+decision boundaries: necessary to seperate +ve/-ve predictions
+2 weights- line; 3 weights- plane; many weights- hyperplane; 
+training classifier= learnings the weights; classification error & accuracy(fraction of corret predictions)
+false positive, false negative and confusion matrix(bonary classification and multiclass classification)
+learnings curves
+
+Learning Curve and Data Quantity
+
+
+
+
+
+
